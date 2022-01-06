@@ -25,3 +25,6 @@ A text input allows users to enter any combination of letters, numbers, or symbo
   - Phone
   - Date
   - Number
+
+### Where
+See Create account template.
