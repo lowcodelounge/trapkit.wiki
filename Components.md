@@ -1,3 +1,13 @@
+## [Button](https://designsystem.digital.gov/components/button/)
+
+### Why
+A button draws attention to important actions with a large selectable surface.
+
+### How
+- To add to a content file, enter this line: `{% include button.html label="Create" link="index.html" style="usa-button--big" new-tab=false %}`.
+- Set `new-tab` to true if you want the link to open in a new window.
+- Note that the button component uses the `a` (link) element, not the `button` element, because for most prototyping purposes it's more useful to simply enter a link of a page you want to go to when pressing the button.
+
 ## [Prose](https://designsystem.digital.gov/components/prose/)
 
 ### Why
