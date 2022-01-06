@@ -8,14 +8,26 @@ A button draws attention to important actions with a large selectable surface.
 - Set `new-tab` to true if you want the link to open in a new window.
 - Note that the button component uses the `a` (link) element, not the `button` element, because for most prototyping purposes it's more useful to simply enter a link of a page you want to go to when pressing the button.
 
+## [Header](https://designsystem.digital.gov/components/header/)
+
+### Why
+A header helps users identify where they are and provide a quick, organized way to reach the main sections of a website.
+
+### How
+- In the settings (front matter) of a content (markdown) page, add `header: true`.
+- To remove it, change the setting to `header: false` or remove it.
+
+### Where
+See Article template.
+
 ## [Prose](https://designsystem.digital.gov/components/prose/)
 
 ### Why
 Format a block of running text.
 
 ### How
-- In the settings (front matter) of a content (markdown) page, add `prose: yes`.
-- To remove it, change the setting to `prose: no` or remove it.
+- In the settings (front matter) of a content (markdown) page, add `prose: true`.
+- To remove it, change the setting to `prose: false` or remove it.
 
 ### Where
 See Article template.
