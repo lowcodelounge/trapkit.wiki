@@ -1,43 +1,43 @@
 ## [Button](https://designsystem.digital.gov/components/button/)
 
-### Why
+Why:
 A button draws attention to important actions with a large selectable surface.
 
-### How
+How:
 - To add to a content file, enter this line: `{% include button.html label="Create" link="index.html" style="usa-button--big" new-tab=false %}`.
 - Set `new-tab` to true if you want the link to open in a new window.
 - Note that the button component uses the `a` (link) element, not the `button` element, because for most prototyping purposes it's more useful to simply enter a link of a page you want to go to when pressing the button.
 
 ## [Header](https://designsystem.digital.gov/components/header/)
 
-### Why
+Why:
 A header helps users identify where they are and provide a quick, organized way to reach the main sections of a website.
 
-### How
+How:
 - In the settings (front matter) of a content (markdown) page, add `header: true`.
 - To remove it, change the setting to `header: false` or remove it.
 
-### Where
+Where:
 See Article template.
 
 ## [Prose](https://designsystem.digital.gov/components/prose/)
 
-### Why
+Why:
 Format a block of running text.
 
-### How
+How:
 - In the settings (front matter) of a content (markdown) page, add `prose: true`.
 - To remove it, change the setting to `prose: false` or remove it.
 
-### Where
+Where:
 See Article template.
 
 ## [Text input](https://designsystem.digital.gov/components/text-input/)
 
-### Why
+Why:
 A text input allows users to enter any combination of letters, numbers, or symbols.
 
-### How
+How:
 - To add to a content file, enter this line: `{% include text-input.html label="The Label" id="the-label" type="text" %}`.
 - The label is the text that appears above the input.
 - The id is useful for referring to the input for different interactions.
@@ -48,5 +48,5 @@ A text input allows users to enter any combination of letters, numbers, or symbo
   - Date
   - Number
 
-### Where
+Where:
 See Create account template.
