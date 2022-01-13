@@ -60,21 +60,21 @@ _Details about the solution worth calling out to avoid problems_
 
 ### Styling
 
-While styling is not hugely important for prototyping, the utility classes available with the Design System can be useful for getting what you want on a particular page. The challenge is that by adding these settings to the includes can start to muddy them up and make it difficult to scan the content. I've already started experimenting with moving some of the styling to page front matter so it's still on the content page but not mixed in with the include statement. Overall we want to find a balance of keep the content simple and readable while allowing for some useful customization of components.
+While styling is not hugely important for prototyping, the utility classes available with the Design System can be useful for getting what you want on a particular page. The challenge is that adding these settings to the includes can start to muddy them up and make it difficult to scan the content. I've already started experimenting with moving some of the styling to page front matter so it's still on the content page but not mixed in with the include statement. Overall we want to find a balance of keeping the content simple and readable while allowing for some useful customization of components.
 
 ### Complex components with iteration
 
-Some components like `Card` or `Side navigation` that are intended to be used with X number of content items could get tricky and require a different approach than some of the more basic components like `Button` or `Text input`. I haven't dug into these yet, but the intent is stay focused on the principles of "more content, less code" on the page.
+Some components like `Card` or `Side navigation` that are intended to be used with X number of content items could get tricky and require a different approach than some of the more basic components like `Button` or `Text input`. I haven't dug into these yet, but the intent is to stay focused on the principles of "more content, less code" on the page.
 
 ### Layout
 
-I've tried some proofs-of-content with doing custom layout on a page without HTML, but it does get a bit complex with using Liquid template variables. Still more to experiment with here, but avoid getting too caught up in providing all the possible layout functionality. It may be fine to just offer a few present options as templates.
+I've tried some proofs-of-concept with doing custom layout on a page without HTML, but it does get a bit complex with using Liquid template variables. Still more to experiment with here, but avoid getting too caught up in providing all the possible layout functionality. It may be fine to just offer a few preset options as templates.
 
 ## No-Gos
 
 ### Interactivity with JavaScript
 
-One challenge we still face with this approach is interactivity. While you can do a lot with prototyping by just hiding and showing elements in response to some user input, that is going to require some JavaScript. For this version, **I think it's important to explore some basic, generic functions** that make the tool versatile. So that might include hiding/showing elements and storing/retrieving components using the browser's `localstorage` functionality. But anything beyond is going to get too complex for what most of the target audience would be comfortable with.
+Well, "maybe-go." One challenge we still face with this approach is interactivity. While you can do a lot with prototyping by just hiding and showing elements in response to some user input, that is going to require some JavaScript. For this version, **I think it's important to explore some basic, generic functions** that make the tool versatile enough. So that might include hiding/showing elements and storing/retrieving components using the browser's `localstorage` functionality. But anything beyond that is going to get too complex for what most of the target audience would be comfortable with (and my comfort level with coding).
 
 ### All the components
 
