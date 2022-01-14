@@ -23,7 +23,7 @@ How:
 Where:
 See Article template.
 
-## Link
+## [Link](https://designsystem.digital.gov/components/link/)
 
 Why:
 A link connects users to a different page or further information.
