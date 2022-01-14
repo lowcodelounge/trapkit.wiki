@@ -20,6 +20,19 @@ How:
 Where:
 See Article template.
 
+## Link
+
+Why:
+A link connects users to a different page or further information.
+
+How:
+- To add to a content file, enter this line: `{% include link.html label="Link text" link="index.html" %}`.
+- Set `new-tab` to true if you want the link to open in a new window.
+- Other settings:
+  - id
+  - new-tab (true or false)
+  - style
+
 ## [Prose](https://designsystem.digital.gov/components/prose/)
 
 Why:
