@@ -36,6 +36,19 @@ How:
   - new-tab (true or false)
   - style
 
+## [Icon](https://designsystem.digital.gov/components/icon/)
+
+Why: Icons help communicate meaning, actions, status, or feedback.
+
+How:
+- Use the filter on the [Icon component page](https://designsystem.digital.gov/components/icon/) to find the name of the icon you want to use.
+- Add it to the page, like this: `{% include components/icon.html icon="info" %}`.
+- You can change the size by adding a setting between 3 and 9 to multiply the size by that amount, like this: `size="4"`.
+- You can use style settings. For example, to change the color, add this setting: `style="text-base"`.
+- Note that icons are added to the page as inline elements, but if they are at the beginning of a paragraph, the paragraph will start on a new line. You can use the float utility to move it next to paragraph text instead of above or below it, like this: `style="float-left"`.
+
+Where: See Create account template.
+
 ## [Prose](https://designsystem.digital.gov/components/prose/)
 
 Why:
