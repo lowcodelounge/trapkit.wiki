@@ -22,6 +22,19 @@ How:
 
 Where: See Address template. 
 
+## [Dropdown](https://designsystem.digital.gov/components/dropdown/)
+
+Why: A dropdown allow users to select one of more than a few or less than a dozen or so options.
+
+How:
+
+- To add to a content file, enter this line: `{% include components/dropdown.html label="Country" values="Canada,Cuba,Iceland,Ireland,Mexico,United Kingdom,United States" %}`.
+- Note the values are included directly in the include statement and separated by commas.
+- If you have a large number of options, use Combo box instead.
+- If you only have a few options, consider using Radio buttons instead.
+
+Where: See Address template.
+
 ## [Header](https://designsystem.digital.gov/components/header/)
 
 Why:
