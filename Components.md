@@ -11,6 +11,17 @@ How:
   - new-tab (true or false)
   - style
 
+## [Combo box](https://designsystem.digital.gov/components/combo-box/)
+
+Why: A combo box helps users select an item from a large list of options.
+
+How:
+1. Create a CSV file with the column heading `name`.
+2. Upload it to the `_data` folder.
+3. In the `values` setting, reference the data file like this: `site.data.FILENAME`. Note there are no quotes when referencing this file because it's a separate thing, not text: `{% include components/combo-box.html label="State" values=site.data.states %}`.
+
+Where: See Address template. 
+
 ## [Header](https://designsystem.digital.gov/components/header/)
 
 Why:
