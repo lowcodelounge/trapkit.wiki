@@ -19,6 +19,9 @@ How:
 - To add to a content file, enter this line: `{% include components/checkbox.html labels="Check yourself" %}`.
 - You can add multiple checkboxes within a single component by including multiple labels, separated by commas (with no spaces), like this: `{% include components/checkbox.html labels="This applies,Also this one,Don’t forget about me" %}`.
 - You can optionally use the “tile” styling by adding `tile=true`. (No quotes.)
+- Note that there are no custom styling options for this component because of the complexity involved.
+
+Where: See Simple form template.
 
 ## [Combo box](https://designsystem.digital.gov/components/combo-box/)
 
@@ -93,6 +96,17 @@ How:
 
 Where:
 See Article template.
+
+## [Radio buttons](https://designsystem.digital.gov/components/radio-buttons/)
+
+Why: Radio buttons allow users to select exactly one choice from a group.
+
+How:
+- To add to a content file, enter this line: `{% include components/radio-buttons.html legend="I am legend" labels="Yes,No,Maybe so" %}`.
+- You can optionally use the “tile” styling by adding `tile=true`. (No quotes.)
+- Note that there are no custom styling options for this component because of the complexity involved.
+
+Where: See Simple form template.
 
 ## [Text input](https://designsystem.digital.gov/components/text-input/)
 
