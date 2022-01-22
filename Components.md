@@ -144,5 +144,5 @@ See Create account template.
 Why: A tooltip provides additional context when hovering over or focusing on an interactive element.
 
 How:
-- To add a tooltip to a button or link component, add the `usa-tooltip` style and text using the `tooltip` setting, like this: `{% include button.html label="Create" link="#" style="usa-tooltip" tooltip="Click me to create an account" %}`
+- To add a tooltip to a button or link component, add the `usa-tooltip` style and text using the `tooltip` setting, like this: `{% include components/button.html label="Create" link="#" style="usa-tooltip" tooltip="Click me to create an account" %}`
 - Change the position by adding the `tooltip-position` setting, like this: `tooltip-position="right"`.
