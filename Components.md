@@ -108,6 +108,16 @@ How:
 
 Where: See Simple form template.
 
+## [Tag](https://designsystem.digital.gov/components/tag/)
+
+Why: A tag draws attention to new or categorized content elements.
+
+How: 
+- To add to a content file, enter this line: `{% include components/tag.html labels="one,two,three" %}`.
+- As shown above, you can add multiple tags using one component instance with multiple labels separated by commas. (No spaces.)
+
+Where: See Article template.
+
 ## [Text input](https://designsystem.digital.gov/components/text-input/)
 
 Why:
