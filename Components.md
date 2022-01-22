@@ -4,7 +4,7 @@ Why:
 A button draws attention to important actions with a large selectable surface.
 
 How:
-- To add to a content file, enter this line: `{% include button.html label="Create" link="index.html" %}`.
+- To add to a content file, enter this line: `{% include components/button.html label="Create" link="index.html" %}`.
 - Note that the button component uses the `a` (link) element, not the `button` element, because for most prototyping purposes it's more useful to simply enter a link of a page you want to go to when pressing the button.
 - Other settings:
   - id
