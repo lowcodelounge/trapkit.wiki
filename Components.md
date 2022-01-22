@@ -124,7 +124,7 @@ Why:
 A text input allows users to enter any combination of letters, numbers, or symbols.
 
 How:
-- To add to a content file, enter this line: `{% include text-input.html label="The Label" type="text" %}`.
+- To add to a content file, enter this line: `{% include components/text-input.html label="The Label" type="text" %}`.
 - The label is the text that appears above the input.
 - The id is automatically generated in a url-friendly format from the label. For example, `The Label` is converted to `the-label`.
 - The default type is text, but there are other options that affect the behavior of the input:
