@@ -4,7 +4,15 @@ This approach uses the `localStorage` feature of the browser.
 
 ## Saving data
 
-To save data, just add this line at the bottom of a content page that has inputs on it (like text inputs, radio buttons, etc.): `{% include actions/save-data.html %}`
+To save data, just add this line to the "front matter" settings at the top of a content page that has inputs on it (like text inputs, radio buttons, etc.): `save-data: true`. (This works too: `save-data: yes, please`.) It will look something like this:
+
+```
+---
+layout: default
+header: true
+save-data: true
+---
+```
 
 This will automatically save any entered data *any time you "unfocus" on an input*. You don't have to take any other actions to save the data, but keep in mind this also means it's very easy to change the data.
 
