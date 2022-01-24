@@ -6,7 +6,7 @@ This approach uses the `localStorage` feature of the browser.
 
 To save data, just add this line at the bottom of a content page that has inputs on it (like text inputs, radio buttons, etc.): `{% include actions/save-data.html %}`
 
-This will automatically save any entered data *any time you "unfocus" on an input*. You don't have to take any other actions to save the data, but this also means it's very easy to change the data.
+This will automatically save any entered data *any time you "unfocus" on an input*. You don't have to take any other actions to save the data, but keep in mind this also means it's very easy to change the data.
 
 The data is saved using a "key/value" pair. The key is the name of the piece of data. The value is the data entered in the input.
 
