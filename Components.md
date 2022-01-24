@@ -1,3 +1,5 @@
+For a quick reference of all the components and how to add them to a page, see the [Component kitchen sink](https://pglevy.github.io/rwp-toolkit/docs/component-kitchen-sink.html).
+
 ## [Button](https://designsystem.digital.gov/components/button/)
 
 Why:
