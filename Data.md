@@ -20,7 +20,7 @@ It will show up on the page inside a `p` (paragraph) element.
 
 If you want the data to show up inside an input, you can add the setting `put-it-here`, like this: `{% include actions/get-data.html get-this="page-name-input-name" put-it-here="input-id-based-on-label" %}`.
 
-The id of the input where you want to enter saved data is based on its label. So if the label is `Full name`, the id will be `full-name`.
+The id of the input where you want to put saved data is based on its label. So if the label is `Full name`, the id will be `full-name`.
 
 ## Reviewing and clearing data
 
