@@ -48,3 +48,9 @@ How:
 - You can also specify an element to receive focus when the element is shown, using the `focus-this` setting.
 - The names of the elements are the ids. In some cases, you may define this yourself using a setting. In other cases, like buttons and links, they are automatically generated from the label.
   - Automatically generated ids are "url-friendly," so the id for a button labeled "Close This Thing" will become `close-this-thing`.
+
+## Data
+
+Why: Use previously captured data to make prototypes more real and personal.
+
+How: See [Retrieving saved data](https://github.com/pglevy/rwp-toolkit/wiki/Data#retrieving-saved-data).
