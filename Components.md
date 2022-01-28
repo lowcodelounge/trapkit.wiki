@@ -13,6 +13,19 @@ How:
   - new-tab (true or false)
   - style
 
+## [Card](https://designsystem.digital.gov/components/card/)
+
+Why: Cards contain content and actions about a single subject.
+
+How:
+- To add to a content file, enter this line: `{% include components/card.html width="tablet:grid-col-4" %}`.
+- Set the width of the cards using the [Grid](https://designsystem.digital.gov/utilities/layout-grid/) system, including different settings for different breakpoints as needed.
+  - In the example above (`tablet:grid-col-4`), the card will take up the full width at smaller screens (all 12 columns). Then at the tablet breakpoint, each card will take up 4 columns on a row.
+- Each instance of the component can reference its own content/data source that contains multiple cards. To create a new data file:
+  1. Create a YAML file similar to the example `cards.yml` files in the `_data` folder.
+  2. Upload it to the `_data` folder.
+  3. In the `values` setting, reference the data file like this: `site.data.FILENAME`. Note there are no quotes when referencing this file because it's a separate thing, not text: `{% include components/card.html width="col-6" values=site.data.mycards %}`.
+
 ## [Checkbox](https://designsystem.digital.gov/components/checkbox/)
 
 Why: Checkboxes allow users to select one or more options from a list.
