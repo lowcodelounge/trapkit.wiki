@@ -1,5 +1,30 @@
 For a quick reference of all the components and how to add them to a page, see the [Component kitchen sink](https://pglevy.github.io/rwp-toolkit/docs/component-kitchen-sink.html).
 
+## [Breadcrumb](https://designsystem.digital.gov/components/breadcrumb/)
+
+Why: Breadcrumbs provide secondary navigation to help users understand where they are in a website.
+
+How:
+- To add to a content file, enter this line: `{% include components/breadcrumb.html %}`.
+- Home and Current Page are included by default.
+- The title will be the `h1` from the content area (preceded by single `#` and a space in Markdown) unless specify a different title in the front matter, like this: `title: Something Else`. (See the front matter example below.)
+- To remove the current page, add this setting to the include statement: `current-page=false`.
+- To add links in between Home and Current Page, add links to the front matter of the content page, like this:
+
+```
+---
+layout: grid-container
+title: Alternate Page Title
+breadcrumbs:
+- name: Framework
+  url: framework/
+- name: Molecules
+  url: framework/molecules/
+---
+```
+
+Where: See Cards template.
+
 ## [Button](https://designsystem.digital.gov/components/button/)
 
 Why:
