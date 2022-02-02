@@ -148,6 +148,23 @@ How:
 
 Where: See Simple form template.
 
+## [Side navigation](https://designsystem.digital.gov/components/side-navigation/)
+
+Why: Hierarchical, vertical navigation to place at the side of a page.
+
+How:
+1. Set up a data file with link text and URLs as needed. See `_data/sidenav.yml` as an example.
+2. Set up a content include include with this line: `{% include components/side-navigation.html values=site.data.sidenav %}`. See `_includes/content/side-nav.md` as an example.
+  - Values should reference the name of your data file (without the suffix).
+3. On your content page, use the sidebar layout `layout: sidebar`, and assign the include to the content setting: `sidebar: side-nav.md`.
+  - For highlighting current nav, use `sidnav-parent` and `sidenav-child` to reference the link text, like this:
+```
+sidenav-parent: Southern
+sidenav-child: Virginia
+```
+
+Where: See Side navigation template.
+
 ## [Tag](https://designsystem.digital.gov/components/tag/)
 
 Why: A tag draws attention to new or categorized content elements.
