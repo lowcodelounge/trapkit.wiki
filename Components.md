@@ -1,4 +1,4 @@
-For a quick reference of all the components and how to add them to a page, see the [Component kitchen sink](https://pglevy.github.io/rwp-toolkit/docs/component-kitchen-sink.html).
+For a quick reference of all the components and how to add them to a page, see the [Component kitchen sink](https://pglevy.github.io/trapkit/docs/component-kitchen-sink.html).
 
 ## [Accordion](https://designsystem.digital.gov/components/accordion/)
 
