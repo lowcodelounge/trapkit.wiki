@@ -28,6 +28,14 @@ Content for this feature
 
 Where: See FAQ template.
 
+## [Alert](https://designsystem.digital.gov/components/alert/)
+
+Why: An alert keeps users informed of important and sometimes time-sensitive changes.
+
+How:
+- To add to a content file, enter this line: `{% include components/alert.html heading="Warning" text="This form may cause unusual levels of excitement." type="warning" %}`.
+- Available types are: info, warning, error, success
+
 ## [Breadcrumb](https://designsystem.digital.gov/components/breadcrumb/)
 
 Why: Breadcrumbs provide secondary navigation to help users understand where they are in a website.
