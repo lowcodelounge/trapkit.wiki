@@ -1,5 +1,33 @@
 For a quick reference of all the components and how to add them to a page, see the [Component kitchen sink](https://pglevy.github.io/rwp-toolkit/docs/component-kitchen-sink.html).
 
+## [Accordion](https://designsystem.digital.gov/components/accordion/)
+
+Why: An accordion is a list of headers that hide or reveal additional content when selected.
+
+How:
+1. Define collections of content in the `_config.yml` file.
+
+```
+collections:
+  - borrowing
+  - charters
+```
+
+2. Create a folders for each collection in the `collections` folder. NOTE: Each folder must have an underscore (`_`) in front of it. For example, if you define a collection called "features," you have to create a folder called `_features` inside the `collections` folder.
+3. In each collection folder, create Markdown content files for each item. Each file should have a `title` setting in the front matter, along with the content.
+
+```
+---
+title: Name of the feature
+---
+
+Content for this feature
+```
+4. Add the accordion component to a content file using this line: `{% include components/accordion.html collection=site.charters %}`.
+  - The collection setting is entered as `site.name-of-your-collection` with no quotes.
+
+Where: See FAQ template.
+
 ## [Breadcrumb](https://designsystem.digital.gov/components/breadcrumb/)
 
 Why: Breadcrumbs provide secondary navigation to help users understand where they are in a website.
