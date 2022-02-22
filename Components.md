@@ -38,6 +38,18 @@ How:
 
 Where: See Simple form template.
 
+## [Basic Header](https://designsystem.digital.gov/components/header/)
+
+Why:
+A header helps users identify where they are and provide a quick, organized way to reach the main sections of a website.
+
+How:
+- In the settings (front matter) of a content (markdown) page, add `header: true`.
+- To remove it, change the setting to `header: false` or remove it.
+
+Where:
+See Article template.
+
 ## [Breadcrumb](https://designsystem.digital.gov/components/breadcrumb/)
 
 Why: Breadcrumbs provide secondary navigation to help users understand where they are in a website.
@@ -124,18 +136,6 @@ How:
 - If you only have a few options, consider using Radio buttons instead.
 
 Where: See Address template.
-
-## [Header](https://designsystem.digital.gov/components/header/)
-
-Why:
-A header helps users identify where they are and provide a quick, organized way to reach the main sections of a website.
-
-How:
-- In the settings (front matter) of a content (markdown) page, add `header: true`.
-- To remove it, change the setting to `header: false` or remove it.
-
-Where:
-See Article template.
 
 ## [Link](https://designsystem.digital.gov/components/link/)
 
