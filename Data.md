@@ -35,3 +35,15 @@ The id of the input where you want to put saved data is based on its label. So i
 To see all the data you have saved for a particular prototype, you can go to this page: `/docs/data.html`.
 
 You have the option here to clear out all the data to reset the prototype.
+
+## Included data files
+
+These are the data files that are included in the project, either as part of the template examples or documentation.
+
+`cards.yml`: example card content for the [Cards template](https://trapkit.co/templates/cards.html).
+`componentnav.yml`: side nav content for the [Component kitchen sink](https://trapkit.co/docs/component-kitchen-sink.html).
+`contentnav.yml`: side nav content for the [Content kitchen sink](https://trapkit.co/docs/content-kitchen-sink.html).
+`nav.yml`: example content for the [Basic header component](https://github.com/pglevy/trapkit/wiki/Components#basic-header).
+`quotes.yml`: content for the social proof on the public facing home page.
+`sidenav.yml`: example side nav content for the [Side navigation component](https://github.com/pglevy/trapkit/wiki/Components#side-navigation).
+`states.csv`: example content for the [Combo box component](https://github.com/pglevy/trapkit/wiki/Components#combo-box).
