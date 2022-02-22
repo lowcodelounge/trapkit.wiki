@@ -1,0 +1,3 @@
+Content is entered using GitHub-flavored Markdown. You can read the [GitHub guidance](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) on this or see the [official spec](https://github.github.com/gfm/).
+
+But for quick reference when creating content, you can refer to the [Content kitchen sink](https://trapkit.co/docs/content-kitchen-sink.html), which has examples and copyable snippets of the most commonly used elements.
