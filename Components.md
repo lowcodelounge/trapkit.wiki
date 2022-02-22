@@ -38,7 +38,7 @@ How:
 
 Where: See Simple form template.
 
-## [Basic Header](https://designsystem.digital.gov/components/header/)
+## [Basic header](https://designsystem.digital.gov/components/header/)
 
 Why:
 A header helps users identify where they are and provide a quick, organized way to reach the main sections of a website.
