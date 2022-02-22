@@ -51,6 +51,4 @@ How:
 
 ## Data
 
-Why: Use previously captured data to make prototypes more real and personal.
-
-How: See [Retrieving saved data](https://github.com/pglevy/rwp-toolkit/wiki/Data#retrieving-saved-data).
+See the [Data page](https://github.com/pglevy/trapkit/wiki/Data) for details on actions relating to saving, retrieving, reviewing, and clearing data.
