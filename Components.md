@@ -213,6 +213,15 @@ How:
 
 Where: See Article template.
 
+## [Text Area](https://designsystem.digital.gov/components/text-input/)
+
+Why: A text area allows users to enter multi-line form content.
+
+How: 
+- To add to a content file, enter this line: `{% include components/text-area.html label="The Label" %}`.
+
+Where: See Address template.
+
 ## [Text input](https://designsystem.digital.gov/components/text-input/)
 
 Why:
@@ -231,8 +240,7 @@ How:
 - Other settings:
   - style
 
-Where:
-See Create account template.
+Where: See Create account template.
 
 ## [Tooltip](https://designsystem.digital.gov/components/tooltip/)
 
