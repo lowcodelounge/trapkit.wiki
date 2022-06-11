@@ -107,7 +107,7 @@ Why: Checkboxes allow users to select one or more options from a list.
 
 How:
 - To add to a content file, enter this line: `{% include components/checkbox.html labels="Check yourself" %}`.
-- You can add multiple checkboxes within a single component by including multiple labels, separated by commas (with no spaces), like this: `{% include components/checkbox.html labels="This applies,Also this one,Don’t forget about me" %}`.
+- You can add multiple checkboxes within a single component by including multiple labels, separated by the vertical line character `|` (with no spaces), like this: `{% include components/checkbox.html labels="This applies|Also this one|Don’t forget about me" %}`.
 - You can optionally use the “tile” styling by adding `tile=true`. (No quotes.)
 - Note that there are no custom styling options for this component because of the complexity involved.
 
