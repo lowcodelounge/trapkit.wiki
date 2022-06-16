@@ -57,7 +57,7 @@ Why: Breadcrumbs provide secondary navigation to help users understand where the
 How:
 - To add to a content file, enter this line: `{% include components/breadcrumb.html %}`.
 - Home and Current Page are included by default.
-- The title will be the `h1` from the content area (preceded by single `#` and a space in Markdown) unless specify a different title in the front matter, like this: `title: Something Else`. (See the front matter example below.)
+- The title will be the `h1` from the content area (preceded by single `#` and a space in Markdown) unless you specify a different title in the front matter, like this: `title: Something Else`. (See the front matter example below.)
 - To remove the current page, add this setting to the include statement: `current-page=false`.
 - To add links in between Home and Current Page, add links to the front matter of the content page, like this:
 
@@ -130,8 +130,8 @@ Why: A dropdown allow users to select one of more than a few or less than a doze
 
 How:
 
-- To add to a content file, enter this line: `{% include components/dropdown.html label="Country" values="Canada,Cuba,Iceland,Ireland,Mexico,United Kingdom,United States" %}`.
-- Note the values are included directly in the include statement and separated by commas.
+- To add to a content file, enter this line: `{% include components/dropdown.html label="Country" values="Canada|Cuba|Iceland|Ireland|Mexico|United Kingdom|United States" %}`.
+- Note the values are included directly in the include statement and separated by the vertical line character `|`.
 - If you have a large number of options, use Combo box instead.
 - If you only have a few options, consider using Radio buttons instead.
 
@@ -180,7 +180,7 @@ See Article template.
 Why: Radio buttons allow users to select exactly one choice from a group.
 
 How:
-- To add to a content file, enter this line: `{% include components/radio-buttons.html legend="I am legend" labels="Yes,No,Maybe so" %}`.
+- To add to a content file, enter this line: `{% include components/radio-buttons.html legend="I am legend" labels="Yes|No|Maybe so" %}`.
 - You can optionally use the “tile” styling by adding `tile=true`. (No quotes.)
 - Note that there are no custom styling options for this component because of the complexity involved.
 
