@@ -131,7 +131,7 @@ Why: A dropdown allow users to select one of more than a few or less than a doze
 How:
 
 - To add to a content file, enter this line: `{% include components/dropdown.html label="Country" values="Canada|Cuba|Iceland|Ireland|Mexico|United Kingdom|United States" %}`.
-- Note the values are included directly in the include statement and separated by the vertical line character `|`.
+- Note the values are included directly in the include statement and separated by the vertical line character `|` (no spaces).
 - If you have a large number of options, use Combo box instead.
 - If you only have a few options, consider using Radio buttons instead.
 
@@ -208,8 +208,8 @@ Where: See Side navigation template.
 Why: A tag draws attention to new or categorized content elements.
 
 How: 
-- To add to a content file, enter this line: `{% include components/tag.html labels="one,two,three" %}`.
-- As shown above, you can add multiple tags using one component instance with multiple labels separated by commas. (No spaces.)
+- To add to a content file, enter this line: `{% include components/tag.html labels="one|two|three" %}`.
+- As shown above, you can add multiple tags using one component instance with multiple labels separated by the vertical line character `|` (no spaces).
 
 Where: See Article template.
 
