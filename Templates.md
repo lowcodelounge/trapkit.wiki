@@ -1,6 +1,6 @@
 These are the example pages in the site. You can view them on the live site by going to `/templates/template-name.html` or see them in the code under `/templates/template-name.md`:
 
-- [Address](https://trapkit.co/templates/address.html: an address input form
+- [Address](https://trapkit.co/templates/address.html): an address input form
 - `article`: a long form content page using the Prose formatting
 - `cards`: a collection of content using the Card component
 - `create-account`: an account creation page with inputs, radio buttons, and a checkbox
